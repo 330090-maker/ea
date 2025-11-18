@@ -1,0 +1,7 @@
+const game = (m = Math.floor(Math.random() *
+100) + 1, g) => (g = prompt('Guess the number
+(1-100) or type "exit"):'), g === null ||
+g.toLowerCase() === 'exit' ? 'Game ended.' : g 
+< m ? 'Too low! Try again.' : g > m ? 'Too
+high! Try again.' : 'You won! The number was '
++ m + '!');
